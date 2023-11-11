@@ -1,5 +1,3 @@
-Now - we don't need to have 1+, as we don't need photos of food
-
 1. How many recipes:
 * Training 720,639
 * Validation 155,036
@@ -12,7 +10,7 @@ Now - we don't need to have 1+, as we don't need photos of food
 * unit
 * quantity
 3. Can we parse them easily with the flow graph?
-* TODO
+* Yes, we can do directly mapping. But it may require some specific parsing, I didn't test it
 4. Usefuleness
 * I think it is very useful. Large dataset with title, list and a sequence of ingredients. Great for prompting LLM for a description
 5. Other metadata
