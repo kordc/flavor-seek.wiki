@@ -9,7 +9,8 @@
 * a sequence of instructions for preparing a dish
 * keywords for searching
 3. Can we parse them easily with the flow graph?
-TODO
+* Yes -> Flowgraph needs name, steps, and ingredients.
+* note - I didn't test it! We'd need to parse the data, but we have everything we need to do it
 4. Usefuleness
 It's all written in Chinese. We'd need to translate it first. Or, if we use LLM for labeling that understands Chinese, we wouldn't have to
 The description sounds great!! But when I translated an example it was not so great, Chinese people probably have different ways of describing the dish. It would require more work than the English one, but maybe those descriptions will be more useful than I think.
